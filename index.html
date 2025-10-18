@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git Fetch</title>
+
+  <!-- Favicon -->
+   <link rel="icon" type="image/png" href="https://i.postimg.cc/fWcddWvC/gitfetch-logo.png">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body style="font-family: 'Josefin Sans', sans-serif;" class="bg-[url('bg.jpg')] bg-cover bg-center bg-no-repeat min-h-screen flex flex-col items-center justify-center">
+
+  <div class="border-2 border-red-300 p-10 rounded-2xl shadow-md shadow-red-500/50 flex flex-col gap-4 bg-white/10 backdrop-blur-xl w-[350px]">
+    <h1 class="text-center font-semibold text-3xl"><span class="text-red-950 text-4xl">G</span>itFetch</h1>
+    <input type="text" id="user" placeholder="Enter GitHub username" class="border border-red-900/50 p-3 rounded-md">
+    <button onclick="searchUser()"class="text-white bg-gradient-to-r from-red-500 via-red-600 to-red-700 hover:bg-gradient-to-br  shadow-lg shadow-red-500/50 dark:shadow-lg dark:shadow-red-800/80 font-medium rounded-lg text-base px-5 py-2.5 text-center me-2 cursor-pointer">Search</button>
+
+    <div id="result" class="text-center "></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
